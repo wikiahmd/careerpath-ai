@@ -110,7 +110,7 @@ py -3.11 -m venv .venv
 python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 python -m pip install "gradio==5.49.1" "spaces==0.52.1"
-$env:GROQ_API_KEY = "YOUR_API_KEY"
+$env:GROQ_API_KEY = "MY_API_KEY"
 $env:GROQ_MODEL = "openai/gpt-oss-20b"
 python app.py
 ```
@@ -154,4 +154,4 @@ Use only public or original non-confidential documents. Uploaded content may be 
 
 ## Author
 
-Wiqar Ahmed — RAG bootcamp project.
+Wiqar Ahmed 
