@@ -1,0 +1,6 @@
+Role,Core skills,Starter project,Learning milestone
+Frontend Developer,"HTML; CSS; JavaScript; React",Responsive portfolio website,Build and deploy an accessible interface
+Backend Developer,"Python or Node.js; REST APIs; SQL; Git",Task management API,Implement CRUD and database queries
+Data Analyst,"SQL; Excel; Python; visualization",Sales dashboard,Clean data and explain findings
+Machine Learning Engineer,"Python; pandas; scikit-learn; evaluation",Customer churn classifier,Compare baseline models and report recall
+Full Stack Developer,"JavaScript; React; Node.js; SQL; Git",Job application tracker,Connect a frontend to an API and database

@@ -1,0 +1,4 @@
+CareerPathAI: Interview preparation
+For behavioral interviews, use the STAR method: Situation, Task, Action and Result. Explain the context, your responsibility, your specific contribution and the measurable outcome. Prepare three stories about teamwork, debugging and learning from a mistake.
+For technical interviews, practice explaining your reasoning aloud. Clarify the problem, propose an approach, discuss edge cases, implement it and test it. If you are unsure, explain what you know rather than bluffing.
+Before an interview, review the role description and prepare two questions about the team, mentorship or project expectations. After the interview, record what went well and what to improve.

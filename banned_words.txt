@@ -1,0 +1,3 @@
+# One blocked word or phrases per line
+careerblocktest
+exam cheating
